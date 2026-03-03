@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hitesh Ultimate Salon & Spa | Manjalpur, Vadodara</title>
+  <meta name="description"
+    content="Hitesh Ultimate Salon & Spa – premium unisex hair and beauty salon in Manjalpur, Vadodara. Book appointments for haircuts, skin care, facials, makeup, and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">✦</div>
+      <div class="preloader-text">Hitesh Ultimate Salon & Spa</div>
+      <div class="preloader-bar">
+        <div class="preloader-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header id="header">
+    <div class="header-inner">
+      <a href="#home" class="brand" onclick="navigate('home')">
+        <span class="brand-icon">✦</span>
+        <div class="brand-text">
+          <span class="brand-name">Hitesh Ultimate</span>
+          <span class="brand-sub">Salon & Spa</span>
+        </div>
+      </a>
+      <nav id="nav">
+        <a href="#home" class="nav-link active" onclick="navigate('home')">Home</a>
+        <a href="#about" class="nav-link" onclick="navigate('about')">About Us</a>
+        <a href="#hair" class="nav-link" onclick="navigate('hair')">Hair</a>
+        <a href="#skin" class="nav-link" onclick="navigate('skin')">Skin</a>
+        <a href="#beauty" class="nav-link" onclick="navigate('beauty')">Beauty</a>
+        <a href="#book" class="nav-link" onclick="navigate('book')">Book Now</a>
+        <a href="#contact" class="nav-link" onclick="navigate('contact')">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" class="mob-link" onclick="navigate('home');closeMobile()">Home</a>
+    <a href="#about" class="mob-link" onclick="navigate('about');closeMobile()">About Us</a>
+    <a href="#hair" class="mob-link" onclick="navigate('hair');closeMobile()">Hair</a>
+    <a href="#skin" class="mob-link" onclick="navigate('skin');closeMobile()">Skin</a>
+    <a href="#beauty" class="mob-link" onclick="navigate('beauty');closeMobile()">Beauty</a>
+    <a href="#book" class="mob-link" onclick="navigate('book');closeMobile()">Book Now</a>
+    <a href="#contact" class="mob-link" onclick="navigate('contact');closeMobile()">Contact</a>
+  </div>
+
+  <!-- ======================== HOME PAGE ======================== -->
+  <section id="home" class="page active">
+
+    <!-- Hero Section -->
+    <div class="hero">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1600&q=80" alt="Luxury Salon Interior"
+          class="hero-img" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal-up" style="animation-delay:0.3s">Welcome to</p>
+        <h1 class="hero-title reveal-up" style="animation-delay:0.6s">
+          <span class="hero-title-line">Hitesh Ultimate</span>
+          <em class="hero-title-italic">Salon & Spa</em>
+        </h1>
+        <p class="hero-tagline reveal-up" style="animation-delay:0.9s">Where Style Meets Elegance</p>
+        <div class="hero-actions reveal-up" style="animation-delay:1.2s">
+          <button class="btn-primary" onclick="navigate('book')">Book Appointment</button>
+          <button class="btn-ghost" onclick="navigate('about')">Our Story</button>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <div class="scroll-icon"></div>
+        <span>Scroll Down</span>
+      </div>
+    </div>
+
+    <!-- Featured Services -->
+    <div class="section services-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="eyebrow">What We Offer</span>
+          <h2>Our Premium Services</h2>
+          <p>Expert care for every style, every occasion</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card reveal-card" style="animation-delay:0.1s" onclick="navigate('hair')">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&q=80" alt="Hair Services" />
+              <div class="card-overlay"></div>
+            </div>
+            <div class="card-body">
+              <div class="card-icon">💇</div>
+              <h3>Hair Services</h3>
+              <p>Haircuts, Color, Spa, Head Massage & Beard Styling</p>
+              <span class="card-cta">Explore →</span>
+            </div>
+          </div>
+          <div class="service-card reveal-card" style="animation-delay:0.2s" onclick="navigate('skin')">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&q=80" alt="Skin Services" />
+              <div class="card-overlay"></div>
+            </div>
+            <div class="card-body">
+              <div class="card-icon">✨</div>
+              <h3>Skin Care</h3>
+              <p>D-Tan, Clean-Up, Premium Facials & Skin Treatments</p>
+              <span class="card-cta">Explore →</span>
+            </div>
+          </div>
+          <div class="service-card reveal-card" style="animation-delay:0.3s" onclick="navigate('beauty')">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&q=80"
+                alt="Beauty Services" />
+              <div class="card-overlay"></div>
+            </div>
+            <div class="card-body">
+              <div class="card-icon">💅</div>
+              <h3>Beauty</h3>
+              <p>Manicure, Pedicure, Bridal & Party Makeup</p>
+              <span class="card-cta">Explore →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Why Choose Us -->
+    <div class="section why-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="eyebrow">Why Choose Us</span>
+          <h2>The Hitesh Difference</h2>
+        </div>
+        <div class="why-grid">
+          <div class="why-card reveal-card" style="animation-delay:0.1s">
+            <div class="why-icon">🏆</div>
+            <h4>Expert Stylists</h4>
+            <p>Trained professionals with years of experience in the latest trends.</p>
+          </div>
+          <div class="why-card reveal-card" style="animation-delay:0.2s">
+            <div class="why-icon">🌿</div>
+            <h4>Premium Products</h4>
+            <p>We use only top-quality, skin-safe products for every treatment.</p>
+          </div>
+          <div class="why-card reveal-card" style="animation-delay:0.3s">
+            <div class="why-icon">😊</div>
+            <h4>Happy Clients</h4>
+            <p>Thousands of satisfied clients trust us for their beauty needs.</p>
+          </div>
+          <div class="why-card reveal-card" style="animation-delay:0.4s">
+            <div class="why-icon">💎</div>
+            <h4>Affordable Luxury</h4>
+            <p>Salon-quality services at prices that won't break the bank.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Testimonials -->
+    <div class="section testimonials-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="eyebrow">Client Love</span>
+          <h2>What Our Clients Say</h2>
+        </div>
+        <div class="testimonial-carousel">
+          <div class="testimonial-track" id="testimonialTrack">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"Best salon in Vadodara! The hair spa treatment was absolutely divine. I left feeling like a new
+                person."</p>
+              <div class="client-info">
+                <div class="client-avatar">P</div>
+                <div><strong>Priya Shah</strong><span>Loyal Client</span></div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"Hitesh bhai ne mara hair cut bhot sari tari che karyo! Staff is very friendly and the salon is always
+                clean."</p>
+              <div class="client-info">
+                <div class="client-avatar">R</div>
+                <div><strong>Rahul Patel</strong><span>Regular Client</span></div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"Got my bridal makeup done here. Absolutely stunning results! The team understood exactly what I
+                wanted."</p>
+              <div class="client-info">
+                <div class="client-avatar">A</div>
+                <div><strong>Anita Mehta</strong><span>Bridal Client</span></div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"The facial here is incredible. My skin glowed for days! Very hygienic and professional environment."
+              </p>
+              <div class="client-info">
+                <div class="client-avatar">S</div>
+                <div><strong>Sunita Desai</strong><span>Skin Care Client</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-dots" id="testimonialDots"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Book Banner -->
+    <div class="cta-banner reveal-up">
+      <div class="container">
+        <div class="cta-inner">
+          <h2>Ready for Your Glow-Up?</h2>
+          <p>Book your appointment today and experience luxury care at great prices.</p>
+          <button class="btn-primary btn-lg" onclick="navigate('book')">Book Appointment Now</button>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ======================== ABOUT PAGE ======================== -->
+  <section id="about" class="page">
+    <div class="page-hero">
+      <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=1200&q=80" alt="Salon Interior" />
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content reveal-up">
+        <span class="eyebrow">Our Story</span>
+        <h1>About Hitesh Ultimate Salon</h1>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <div class="about-story reveal-up">
+          <div class="about-img-wrap">
+            <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=700&q=80" alt="Salon Interior" />
+            <div class="about-badge">Est. 2015</div>
+          </div>
+          <div class="about-text">
+            <span class="eyebrow">Who We Are</span>
+            <h2>A Passion for Beauty</h2>
+            <p>Hitesh Ultimate Salon & Spa was born from a deep passion for beauty, style, and making every client feel
+              their absolute best. Located in the heart of Manjalpur, Vadodara, we've been serving the community with
+              heartfelt dedication and expert craftsmanship.</p>
+            <p>Our unisex salon welcomes everyone — from the client seeking a simple clean haircut to the bride
+              preparing for her special day. We believe that beauty is not just about appearance, it's about confidence,
+              self-expression, and feeling truly wonderful.</p>
+            <div class="about-highlights">
+              <div class="highlight"><span>✓</span> Unisex Salon</div>
+              <div class="highlight"><span>✓</span> Premium Products</div>
+              <div class="highlight"><span>✓</span> Expert Team</div>
+              <div class="highlight"><span>✓</span> Hygienic Environment</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Counters -->
+    <div class="section counters-section">
+      <div class="container">
+        <div class="counters-grid">
+          <div class="counter-card reveal-card" style="animation-delay:0.1s">
+            <div class="counter-num" data-target="5000">0</div>
+            <div class="counter-plus">+</div>
+            <div class="counter-label">Happy Clients</div>
+          </div>
+          <div class="counter-card reveal-card" style="animation-delay:0.2s">
+            <div class="counter-num" data-target="10">0</div>
+            <div class="counter-plus">+</div>
+            <div class="counter-label">Years Experience</div>
+          </div>
+          <div class="counter-card reveal-card" style="animation-delay:0.3s">
+            <div class="counter-num" data-target="20">0</div>
+            <div class="counter-plus">+</div>
+            <div class="counter-label">Services Offered</div>
+          </div>
+          <div class="counter-card reveal-card" style="animation-delay:0.4s">
+            <div class="counter-num" data-target="5">0</div>
+            <div class="counter-plus">★</div>
+            <div class="counter-label">Avg. Rating</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Mission / Vision -->
+    <div class="section mv-section">
+      <div class="container">
+        <div class="mv-grid">
+          <div class="mv-card reveal-card" style="animation-delay:0.1s">
+            <div class="mv-icon">🎯</div>
+            <h3>Our Mission</h3>
+            <p>To deliver world-class beauty and grooming services that enhance confidence and well-being for every
+              client who walks through our doors, at prices that are accessible to all.</p>
+          </div>
+          <div class="mv-card reveal-card" style="animation-delay:0.2s">
+            <div class="mv-icon">🌟</div>
+            <h3>Our Vision</h3>
+            <p>To be Vadodara's most trusted and beloved salon — a place where beauty meets wellness, where tradition
+              meets innovation, and where every visit is a rejuvenating experience.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== HAIR PAGE ======================== -->
+  <section id="hair" class="page">
+    <div class="page-hero">
+      <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=1200&q=80" alt="Hair Services" />
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content reveal-up">
+        <span class="eyebrow">Our Expertise</span>
+        <h1>Hair Services</h1>
+        <p>From classic cuts to stunning transformations</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <!-- Service Showcase -->
+        <div class="section-header reveal-up">
+          <span class="eyebrow">What We Do</span>
+          <h2>Hair Services We Offer</h2>
+        </div>
+        <div class="service-showcase">
+          <div class="showcase-item reveal-card" style="animation-delay:0.1s">
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=500&q=80" alt="Hair Cut" />
+            <div class="showcase-text">
+              <h4>Hair Cut</h4>
+              <p>Precision cuts tailored to your face shape and personal style.</p>
+            </div>
+          </div>
+          <div class="showcase-item reveal-card" style="animation-delay:0.15s">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=500&q=80" alt="Hair Wash" />
+            <div class="showcase-text">
+              <h4>Hair Wash</h4>
+              <p>Refreshing wash with premium shampoos and conditioners.</p>
+            </div>
+          </div>
+          <div class="showcase-item reveal-card" style="animation-delay:0.2s">
+            <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=500&q=80" alt="Hair Spa" />
+            <div class="showcase-text">
+              <h4>Hair Spa</h4>
+              <p>Deep conditioning spa treatments for healthy, lustrous hair.</p>
+            </div>
+          </div>
+          <div class="showcase-item reveal-card" style="animation-delay:0.25s">
+            <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=500&q=80" alt="Hair Color" />
+            <div class="showcase-text">
+              <h4>Hair Color</h4>
+              <p>Global, highlights, balayage, and more with long-lasting color.</p>
+            </div>
+          </div>
+          <div class="showcase-item reveal-card" style="animation-delay:0.3s">
+            <img src="https://images.unsplash.com/photo-1559599101-f09722fb4948?w=500&q=80" alt="Head Massage" />
+            <div class="showcase-text">
+              <h4>Head Massage</h4>
+              <p>Relaxing scalp massage to relieve stress and stimulate growth.</p>
+            </div>
+          </div>
+          <div class="showcase-item reveal-card" style="animation-delay:0.35s">
+            <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=500&q=80" alt="Beard Grooming" />
+            <div class="showcase-text">
+              <h4>Beard Grooming</h4>
+              <p>Expert beard shaping, trimming, and styling for a sharp look.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gender Toggle Price List -->
+        <div class="section-header reveal-up" style="margin-top:4rem">
+          <span class="eyebrow">Transparent Pricing</span>
+          <h2>Hair Service Prices</h2>
+        </div>
+        <div class="gender-toggle reveal-up">
+          <button class="toggle-btn active" id="hairGentsBtn" onclick="switchTab('hair','gents')">
+            <span>👨</span> Gents
+          </button>
+          <button class="toggle-btn" id="hairLadiesBtn" onclick="switchTab('hair','ladies')">
+            <span>👩</span> Ladies
+          </button>
+        </div>
+
+        <div id="hairGents" class="price-table-wrap">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th>Service</th>
+                <th>Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Hair Cut</td>
+                <td><span class="price-badge">₹150</span></td>
+              </tr>
+              <tr>
+                <td>Hair Wash</td>
+                <td><span class="price-badge">₹50</span></td>
+              </tr>
+              <tr>
+                <td>Beard</td>
+                <td><span class="price-badge">₹100</span></td>
+              </tr>
+              <tr>
+                <td>Head Massage</td>
+                <td><span class="price-badge">₹120 / ₹200 / ₹500</span></td>
+              </tr>
+              <tr>
+                <td>Hair Spa</td>
+                <td><span class="price-badge">₹1,500</span></td>
+              </tr>
+              <tr>
+                <td>Hair Spa with Treatment</td>
+                <td><span class="price-badge">₹2,000</span></td>
+              </tr>
+              <tr>
+                <td>Hair Color</td>
+                <td><span class="price-badge">₹500</span></td>
+              </tr>
+              <tr>
+                <td>Shaving Color</td>
+                <td><span class="price-badge">₹200</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div id="hairLadies" class="price-table-wrap hidden">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th>Service</th>
+                <th>Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Hair Cut</td>
+                <td><span class="price-badge">₹450</span></td>
+              </tr>
+              <tr>
+                <td>Hair Wash</td>
+                <td><span class="price-badge">₹150</span></td>
+              </tr>
+              <tr>
+                <td>Head Massage</td>
+                <td><span class="price-badge">₹200 / ₹500</span></td>
+              </tr>
+              <tr>
+                <td>Hair Spa</td>
+                <td><span class="price-badge">₹1,500</span></td>
+              </tr>
+              <tr>
+                <td>Hair Spa with Treatment</td>
+                <td><span class="price-badge">₹2,000</span></td>
+              </tr>
+              <tr>
+                <td>Hair Color</td>
+                <td><span class="price-badge">Depends on colour & hair length</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== SKIN PAGE ======================== -->
+  <section id="skin" class="page">
+    <div class="page-hero">
+      <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=1200&q=80" alt="Skin Care" />
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content reveal-up">
+        <span class="eyebrow">Glow Up</span>
+        <h1>Skin Treatments</h1>
+        <p>Reveal your most radiant skin</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <!-- Skin Service Cards -->
+        <div class="section-header reveal-up">
+          <span class="eyebrow">Skin Services</span>
+          <h2>Expert Skin Care Treatments</h2>
+        </div>
+        <div class="skin-cards">
+          <div class="skin-card reveal-card" style="animation-delay:0.1s">
+            <div class="skin-card-img">
+              <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80"
+                alt="D-Tan Treatment" />
+            </div>
+            <div class="skin-card-body">
+              <h3>D-Tan Treatment</h3>
+              <p>Remove tan, dark spots and uneven skin tone with our professional de-tanning treatments using premium
+                products.</p>
+              <div class="skin-prices">
+                <span class="price-chip">Basic ₹300</span>
+                <span class="price-chip">Standard ₹500</span>
+                <span class="price-chip">Premium ₹600</span>
+              </div>
+            </div>
+          </div>
+          <div class="skin-card reveal-card" style="animation-delay:0.2s">
+            <div class="skin-card-img">
+              <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600&q=80" alt="Clean Up" />
+            </div>
+            <div class="skin-card-body">
+              <h3>Clean Up</h3>
+              <p>Deep pore cleansing, blackhead removal and skin brightening for a fresh, clean complexion after every
+                session.</p>
+              <div class="skin-prices">
+                <span class="price-chip">Basic ₹999</span>
+                <span class="price-chip">Premium ₹1,499</span>
+              </div>
+            </div>
+          </div>
+          <div class="skin-card reveal-card" style="animation-delay:0.3s">
+            <div class="skin-card-img">
+              <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=600&q=80" alt="Facial" />
+            </div>
+            <div class="skin-card-body">
+              <h3>Facial</h3>
+              <p>Luxurious facial treatments that nourish, hydrate and rejuvenate your skin with world-class products
+                and techniques.</p>
+              <div class="skin-prices">
+                <span class="price-chip">₹1,500</span>
+                <span class="price-chip">₹2,000</span>
+                <span class="price-chip">₹2,500</span>
+                <span class="price-chip">₹3,500</span>
+                <span class="price-chip gold">₹5,000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gender Toggle Price Table -->
+        <div class="section-header reveal-up" style="margin-top:4rem">
+          <span class="eyebrow">Transparent Pricing</span>
+          <h2>Skin Treatment Prices</h2>
+        </div>
+        <div class="gender-toggle reveal-up">
+          <button class="toggle-btn active" id="skinGentsBtn" onclick="switchTab('skin','gents')">
+            <span>👨</span> Gents
+          </button>
+          <button class="toggle-btn" id="skinLadiesBtn" onclick="switchTab('skin','ladies')">
+            <span>👩</span> Ladies
+          </button>
+        </div>
+        <div id="skinGents" class="price-table-wrap">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th>Service</th>
+                <th>Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>D-Tan</td>
+                <td><span class="price-badge">₹300 / ₹500 / ₹600</span></td>
+              </tr>
+              <tr>
+                <td>Clean-Up</td>
+                <td><span class="price-badge">₹999 / ₹1,499</span></td>
+              </tr>
+              <tr>
+                <td>Facial</td>
+                <td><span class="price-badge">₹1,500 / ₹2,000 / ₹2,500 / ₹3,500 / ₹5,000</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div id="skinLadies" class="price-table-wrap hidden">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th>Service</th>
+                <th>Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>D-Tan</td>
+                <td><span class="price-badge">₹300 / ₹500 / ₹600</span></td>
+              </tr>
+              <tr>
+                <td>Clean-Up</td>
+                <td><span class="price-badge">₹999 / ₹1,499</span></td>
+              </tr>
+              <tr>
+                <td>Facial</td>
+                <td><span class="price-badge">₹1,500 / ₹2,000 / ₹2,500 / ₹3,500 / ₹5,000</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== BEAUTY PAGE ======================== -->
+  <section id="beauty" class="page">
+    <div class="page-hero">
+      <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1200&q=80" alt="Beauty Services" />
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content reveal-up">
+        <span class="eyebrow">Look Stunning</span>
+        <h1>Beauty Services</h1>
+        <p>Nails, pampering & glamorous makeup</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="eyebrow">Beauty Treatments</span>
+          <h2>Beauty Services for Everyone</h2>
+        </div>
+        <div class="beauty-grid">
+          <div class="beauty-card reveal-card" style="animation-delay:0.1s">
+            <div class="beauty-card-img">
+              <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80"
+                alt="Manicure & Pedicure" />
+            </div>
+            <div class="beauty-card-body">
+              <h3>💅 Manicure & Pedicure</h3>
+              <p>Relaxing hand and foot care treatments with nail shaping, cuticle care, exfoliation, and polish for
+                beautiful, healthy nails.</p>
+              <div class="beauty-price-box">
+                <span class="beauty-price-label">Gents & Ladies</span>
+                <span class="beauty-price-value">₹2,000</span>
+              </div>
+            </div>
+          </div>
+          <div class="beauty-card reveal-card" style="animation-delay:0.2s">
+            <div class="beauty-card-img">
+              <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=80" alt="Makeup" />
+            </div>
+            <div class="beauty-card-body">
+              <h3>💄 Makeup</h3>
+              <p>Expert makeup services for parties, events, photoshoots, and bridal occasions, using premium cosmetics
+                for a flawless finish.</p>
+              <div class="beauty-price-box">
+                <span class="beauty-price-label">Gents & Ladies</span>
+                <span class="beauty-price-value">₹2,000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== BOOK APPOINTMENT PAGE ======================== -->
+  <section id="book" class="page">
+    <div class="page-hero short-hero">
+      <img src="https://images.unsplash.com/photo-1470259078422-826894b933aa?w=1200&q=80" alt="Book Appointment" />
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content reveal-up">
+        <span class="eyebrow">Reserve Your Slot</span>
+        <h1>Book Appointment</h1>
+      </div>
+    </div>
+
+    <div class="section booking-section">
+      <div class="container">
+
+        <!-- Success Screen (hidden initially) -->
+        <div id="bookingSuccess" class="booking-success hidden">
+          <div class="success-icon">✓</div>
+          <h2>Redirecting to WhatsApp!</h2>
+          <p>Your appointment request is ready. Complete the booking by sending the message via WhatsApp.</p>
+          <p class="success-sub">Salon number: <strong>+91 93757 77799</strong></p>
+          <button class="btn-primary" onclick="resetBooking()">Book Another</button>
+        </div>
+
+        <div id="bookingForm" class="booking-form-wrap">
+          <div class="booking-info reveal-card" style="animation-delay:0.1s">
+            <h3>Salon Details</h3>
+            <div class="booking-detail"><span>📍</span>
+              <div><strong>Location</strong>
+                <p>Shop No. 1, Lalbaug Plaza, Manjalpur, Vadodara</p>
+              </div>
+            </div>
+            <div class="booking-detail"><span>📞</span>
+              <div><strong>Phone</strong>
+                <p>+91 93757 77799</p>
+              </div>
+            </div>
+            <div class="booking-detail"><span>🕐</span>
+              <div><strong>Hours</strong>
+                <p>All Days: 8:30 AM – 10:00 PM</p>
+              </div>
+            </div>
+            <div class="booking-detail"><span>📱</span>
+              <div><strong>WhatsApp</strong>
+                <p>Instant confirmation via WhatsApp</p>
+              </div>
+            </div>
+          </div>
+
+          <form id="appointmentForm" class="appointment-form reveal-card" style="animation-delay:0.2s"
+            onsubmit="submitBooking(event)">
+            <h3>Book Your Appointment</h3>
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email (Optional)</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="gender">Gender *</label>
+                <select id="gender" name="gender" required>
+                  <option value="">Select Gender</option>
+                  <option value="Gents">Gents</option>
+                  <option value="Ladies">Ladies</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="service">Service *</label>
+                <select id="service" name="service" required>
+                  <option value="">Select Service</option>
+                  <optgroup label="Hair Services">
+                    <option>Hair Cut</option>
+                    <option>Hair Wash</option>
+                    <option>Beard Grooming</option>
+                    <option>Head Massage</option>
+                    <option>Hair Spa</option>
+                    <option>Hair Spa with Treatment</option>
+                    <option>Hair Color</option>
+                    <option>Shaving Color</option>
+                  </optgroup>
+                  <optgroup label="Skin Treatments">
+                    <option>D-Tan Treatment</option>
+                    <option>Clean-Up</option>
+                    <option>Facial</option>
+                  </optgroup>
+                  <optgroup label="Beauty">
+                    <option>Manicure & Pedicure</option>
+                    <option>Makeup</option>
+                  </optgroup>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="apptDate">Preferred Date *</label>
+                <input type="date" id="apptDate" name="date" required />
+              </div>
+              <div class="form-group">
+                <label for="apptTime">Preferred Time *</label>
+                <input type="time" id="apptTime" name="time" min="08:30" max="22:00" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="notes">Additional Notes</label>
+              <textarea id="notes" name="notes" rows="3"
+                placeholder="Any specific requirements or preferences..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">
+              <span class="btn-icon">📱</span>
+              Book via WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CONTACT PAGE ======================== -->
+  <section id="contact" class="page">
+    <div class="page-hero short-hero">
+      <img src="https://images.unsplash.com/photo-1453928582365-b6ad33cbcf64?w=1200&q=80" alt="Contact Us" />
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content reveal-up">
+        <span class="eyebrow">Get In Touch</span>
+        <h1>Contact Us</h1>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-card reveal-card" style="animation-delay:0.1s">
+              <div class="contact-card-icon">📞</div>
+              <div class="contact-card-body">
+                <h4>Phone</h4>
+                <a href="tel:+919375777799">+91 93757 77799</a>
+                <a href="tel:+918469581273">+91 84695 81273</a>
+              </div>
+            </div>
+            <div class="contact-card reveal-card" style="animation-delay:0.2s">
+              <div class="contact-card-icon">📍</div>
+              <div class="contact-card-body">
+                <h4>Address</h4>
+                <p>Shop Number 1, Lalbaug Plaza Complex,<br />Opposite Bank of Baroda, Main Road,<br />Manjalpur,
+                  Vadodara – 390011, Gujarat</p>
+              </div>
+            </div>
+            <div class="contact-card reveal-card" style="animation-delay:0.3s">
+              <div class="contact-card-icon">📸</div>
+              <div class="contact-card-body">
+                <h4>Instagram</h4>
+                <a href="https://www.instagram.com/hitesh.ultimate.salon" target="_blank"
+                  rel="noopener">@hitesh.ultimate.salon</a>
+              </div>
+            </div>
+            <div class="contact-card reveal-card" style="animation-delay:0.4s">
+              <div class="contact-card-icon">🕐</div>
+              <div class="contact-card-body">
+                <h4>Working Hours</h4>
+                <p>All Days</p>
+                <strong>8:30 AM – 10:00 PM</strong>
+              </div>
+            </div>
+            <!-- Quick WhatsApp Booking Form -->
+            <div class="contact-card wa-booking-card reveal-card" style="animation-delay:0.5s">
+              <div class="wa-booking-header">
+                <div class="wa-booking-icon">💬</div>
+                <div>
+                  <h4>Quick Booking via WhatsApp</h4>
+                  <p>Fill in your details and send instantly</p>
+                </div>
+              </div>
+              <form class="wa-quick-form" onsubmit="sendQuickWhatsApp(event)">
+                <div class="wa-field">
+                  <label for="wqName">Your Name *</label>
+                  <input type="text" id="wqName" placeholder="e.g. Rahul Patel" required />
+                </div>
+                <div class="wa-field">
+                  <label for="wqArea">Your Area *</label>
+                  <input type="text" id="wqArea" placeholder="e.g. Manjalpur, Vadodara" required />
+                </div>
+                <div class="wa-field">
+                  <label for="wqTime">Preferred Time *</label>
+                  <input type="text" id="wqTime" placeholder="e.g. 4:00 PM on Monday" required />
+                </div>
+                <div class="wa-preview" id="wqPreview">
+                  <span class="wa-preview-label">📋 Message Preview</span>
+                  <p id="wqPreviewText">Fill in the form above to preview your message...</p>
+                </div>
+                <button type="submit" class="btn-wa-send">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                    <path
+                      d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                  </svg>
+                  Send via WhatsApp
+                </button>
+              </form>
+            </div>
+          </div>
+          <div class="contact-map reveal-card" style="animation-delay:0.3s">
+            <div class="map-header">
+              <h3>Find Us</h3>
+              <p>Lalbaug Plaza, Manjalpur, Vadodara</p>
+            </div>
+            <div class="map-wrap">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.6584!2d73.1712!3d22.2587!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395fc5f2d8e5c4a3%3A0xb0c1d9e8f2a34567!2sManjalpur%2C%20Vadodara%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1677000000000!5m2!1sen!2sin"
+                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" title="Hitesh Ultimate Salon Location">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-text">
+            <span class="brand-icon">✦</span>
+            <span class="brand-name">Hitesh Ultimate Salon & Spa</span>
+          </div>
+          <p>Premium unisex salon in Manjalpur, Vadodara. Your one-stop destination for hair, skin, and beauty.</p>
+          <a href="https://www.instagram.com/hitesh.ultimate.salon" target="_blank" class="footer-instagram">📸
+            @hitesh.ultimate.salon</a>
+        </div>
+        <div class="footer-links">
+          <h5>Quick Links</h5>
+          <a href="#home" onclick="navigate('home')">Home</a>
+          <a href="#about" onclick="navigate('about')">About Us</a>
+          <a href="#hair" onclick="navigate('hair')">Hair Services</a>
+          <a href="#skin" onclick="navigate('skin')">Skin Treatments</a>
+          <a href="#beauty" onclick="navigate('beauty')">Beauty</a>
+          <a href="#book" onclick="navigate('book')">Book Appointment</a>
+          <a href="#contact" onclick="navigate('contact')">Contact Us</a>
+        </div>
+        <div class="footer-contact">
+          <h5>Contact</h5>
+          <p>📞 +91 93757 77799</p>
+          <p>📞 +91 84695 81273</p>
+          <p>📍 Lalbaug Plaza, Manjalpur, Vadodara – 390011</p>
+          <p>🕐 All Days: 8:30 AM – 10:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Hitesh Ultimate Salon & Spa. All Rights Reserved.</p>
+        <p>Made with ❤️ in Vadodara</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================== FLOATING BUTTONS ======================== -->
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/919375777799" target="_blank" class="wa-float" id="waFloat" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+    <span class="wa-tooltip">Chat with us!</span>
+  </a>
+
+  <!-- AI Chat Button -->
+  <button class="ai-chat-btn" id="aiChatBtn" onclick="toggleChat()" aria-label="AI Chat Assistant">
+    <span class="ai-chat-icon">🤖</span>
+    <span class="ai-chat-tooltip">Ask us anything!</span>
+  </button>
+
+  <!-- ======================== AI CHAT MODAL ======================== -->
+  <div class="chat-modal" id="chatModal">
+    <div class="chat-header">
+      <div class="chat-header-info">
+        <div class="chat-avatar">🤖</div>
+        <div>
+          <strong>Salon Assistant</strong>
+          <span class="chat-status">● Online</span>
+        </div>
+      </div>
+      <button class="chat-close" onclick="toggleChat()">✕</button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-msg bot">
+        <div class="msg-bubble">
+          👋 Hello! I'm your Hitesh Ultimate Salon assistant. How can I help you today?<br /><br />
+          You can ask me about our <strong>services</strong>, <strong>prices</strong>, <strong>timings</strong>, or how
+          to <strong>book an appointment</strong>!
+        </div>
+      </div>
+    </div>
+    <div class="chat-input-wrap">
+      <input type="text" id="chatInput" placeholder="Type your question..."
+        onkeydown="if(event.key==='Enter')sendChat()" />
+      <button onclick="sendChat()" class="chat-send">➤</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
